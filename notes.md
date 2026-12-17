@@ -1,1 +1,2 @@
-Division: return the exact quotient.
+Division: reject a zero divisor. 
+Return the quotient without rounding.
