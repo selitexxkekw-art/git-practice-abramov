@@ -1,0 +1,2 @@
+from converter import celsius_to_fahrenheit 
+assert celsius_to_fahrenheit(0) == 32
